@@ -1,8 +1,8 @@
 # 🐍 Python — Installation & Getting Started
 
-\<p align="center">
-&#x20; \<img src="image/python-banner.png" alt="Python Installation & Getting Started" width="100%">
-\</p>
+<p align="center">
+  <img src="https://github.com/imammularif/Basic-Python/blob/main/image/python-banner.png?raw=true" alt="Python Installation & Getting Started" width="100%">
+</p>
 
 \<p align="center">
 &#x20; \<b>Learn • Code • Build\</b>\<br>
@@ -48,9 +48,9 @@ python3 --version
 
 Jika Python sudah terpasang, terminal akan menampilkan versi Python yang digunakan.
 
-\<p align="center">
-&#x20; \<img src="image/1.png" alt="Memeriksa versi Python melalui Command Prompt" width="75%">
-\</p>
+<p align="center">
+  <img src="https://github.com/imammularif/Basic-Python/blob/main/image/1.png?raw=true" alt="Python Installation" width="75%">
+</p>
 
 ## 2. Menginstal Python
 
@@ -118,7 +118,9 @@ print("Hello World!")
 
 Fungsi `print()` digunakan untuk menampilkan output berupa teks atau informasi ke layar.
 
-\<p align="center">   \<img src="image/2.png" alt="Program Hello World menggunakan Python di VS Code" width="75%"> \</p>
+<p align="center">
+  <img src="https://github.com/imammularif/Basic-Python/blob/main/image/2.png?raw=true" alt="Python Hello World in VS Code" width="75%">
+</p>
 
 ## 3. Menjalankan Program
 
@@ -180,9 +182,7 @@ Dokumentasi ini merupakan langkah awal untuk mempersiapkan lingkungan pengembang
 
 Dengan memahami tahapan instalasi dan penggunaan dasar Python, kamu dapat melanjutkan pembelajaran ke konsep pemrograman yang lebih kompleks serta mengembangkan berbagai project berbasis Python.
 
-\<p align="center">
-&#x20; \<b>Happy Coding! 🐍\</b>
-\</p>
+\<p align="center">   \<b>Happy Coding! 🐍\</b> \</p>
 
 ---
 
