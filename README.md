@@ -1,13 +1,13 @@
-# 🐍 Python — Installation & Getting Started
+# 🐍 Python - Installation & Getting Started
 
 <p align="center">
   <img src="https://github.com/imammularif/Basic-Python/blob/main/image/python-banner.png?raw=true" alt="Python Installation & Getting Started" width="100%">
 </p>
 
-\<p align="center">
-&#x20; \<b>Learn • Code • Build\</b>\<br>
-&#x20; Your First Python Program
-\</p>
+<p align="center">
+  <b>Learn • Code • Build</b><br>
+  Your First Python Program
+</p>
 
 ---
 
@@ -186,6 +186,6 @@ Dengan memahami tahapan instalasi dan penggunaan dasar Python, kamu dapat melanj
 
 ---
 
-\<p align="center">
-&#x20; \<i>Created for Python Learning & Development\</i>
-\</p>
+<p align="center">
+  <i>Created for Python Learning & Development</i>
+</p>
