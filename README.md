@@ -58,11 +58,11 @@ Jika Python belum terpasang pada komputer lokal, lakukan instalasi sesuai dengan
 
 Silakan kunjungi halaman resmi Python untuk mengunduh installer:
 
-\<p align="center">
-&#x20; \<a href="[https://www.python.org/downloads/](https://www.python.org/downloads/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Download-Python%20Official%20Website-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Download-Python%20Official%20Website-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Download Python">
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://www.python.org/downloads/" target="_blank">
+    <img src="https://img.shields.io/badge/Download-Python%20Official%20Website-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Download Python">
+  </a>
+</p>
 
 Pilih installer yang sesuai dengan sistem operasi, kemudian ikuti petunjuk instalasi hingga selesai.
 
